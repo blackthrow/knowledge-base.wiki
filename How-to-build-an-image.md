@@ -1,0 +1,27 @@
+## Prepare Docker container
+
+Configure binfmt support.
+
+`$ docker run --rm --privileged multiarch/qemu-user-static:register --reset --credential yes`
+
+After the container shuts down, all is prepared for us to start the build container.
+
+`$ docker run -it -u build -w /home/build blackthrow/alpine-devel:aarch64 /bin/sh`
+
+You should now be seeing command line prompt.
+
+## Prepare build environment
+
+This section follows instructions from wiki. If stuck, make sure to read the instructions there.
+
+Bootable image is built using customized mkimage script. The script is a part of aports repository. Start by cloning the forked version.
+
+`$ git clone https://github.com/blackthrow/aports -b blackthrow-devel`
+
+The repository is rather large so be patient while it's being cloned. After the cloning is done, change to the new directory.
+
+`$ cd aports/scripts/`
+
+Run the helper script. This will generate an .img file in the same directory.
+
+`$ sh ./blackthrow_build.sh`
