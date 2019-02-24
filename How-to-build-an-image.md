@@ -12,7 +12,7 @@ You should now be seeing command line prompt.
 
 ## Prepare build environment
 
-This section follows instructions from wiki. If stuck, make sure to read the instructions there.
+_This section follows instructions from [wiki](https://wiki.alpinelinux.org/wiki/How_to_make_a_custom_ISO_image_with_mkimage). If stuck, make sure to read the instructions there._
 
 Bootable image is built using customized mkimage script. The script is a part of aports repository. Start by cloning the forked version.
 
