@@ -26,6 +26,6 @@ Run the helper script. This will generate a .tar.gz file in the same directory.
 
 `$ sh ./blackthrow_build.sh`
 
-Optionally you may want to customize which version of Alpine Linux you want to base the image on.
+Optionally you may want to customize which version of Alpine Linux to base the image on.
 
 `$ ALPINE_VERSION=v3.8 sh ./blackthrow_build.sh`
