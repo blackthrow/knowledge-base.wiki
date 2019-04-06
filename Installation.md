@@ -24,4 +24,4 @@ Find out whether you are able to connect to the device via SSH, using Archlinux'
 $ ssh alarm@<your-device-ip>
 ```
 
-If SSH connection works, you may now proceed to configuring the device.
+If SSH connection works, you may now proceed to [first boot configuration](First boot configuration).
