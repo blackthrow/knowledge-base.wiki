@@ -30,9 +30,14 @@ Inside the `playbooks/` directory.
 
 Edit inventory file, change default IP address to one that your device has been assigned.
 
-**TODO**: edit passwords in var/users.yaml
+```
+$ vim inventory.ini
+192.168.0.2 ansible_ssh_user=alarm ansible_ssh_pass=alarm ansible_become_method=su ansible_become_user=root ansible_become_pass=root
+```
 
-**TODO**: edit inventory
+Unless you have changed user's password, Arch Linux defaults **alarm:alarm** and **root:root**, should remain unchanged.
+
+**TODO**: edit passwords in var/users.yaml
 
 Run the `first-boot.yaml` playbook.
 
