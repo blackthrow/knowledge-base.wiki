@@ -26,18 +26,20 @@ Clone GitHub repository `blackthrow/playbooks`.
 $ git clone https://github.com/blackthrow/playbooks && cd playbooks/
 ```
 
-Inside the `playbooks/` directory.
+### Inventory file
 
-Edit inventory file, change default IP address to one that your device has been assigned.
+Inside `inventory.ini`, change default IP address to one that your device has been assigned.
 
 ```
 $ vim inventory.ini
 192.168.0.2 ansible_ssh_user=alarm ansible_ssh_pass=alarm ansible_become_method=su ansible_become_user=root ansible_become_pass=root
 ```
 
-Unless you have changed user's password, Arch Linux defaults **alarm:alarm** and **root:root**, should remain unchanged.
+Unless you have changed user's password, Arch Linux defaults **alarm:alarm** and **root:root**, must remain unchanged.
 
-**TODO**: edit passwords in var/users.yaml
+### User configuration
+
+What users will be created in the system depends on content of file `vars/users.yaml`. TODO!
 
 Run the `first-boot.yaml` playbook.
 
