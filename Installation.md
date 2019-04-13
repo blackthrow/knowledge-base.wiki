@@ -1,7 +1,7 @@
-Download one of the prepared images. For Raspberry Pi 3b/3b+:
+Download an image for your device:
 
 ```
-$ wget https://downloads.blackthrow.org/images/archlinux-rpi3-latest.img
+$ wget !!TODO!!
 ```
 
 Write the image to a removable media (i.e. sd card):
