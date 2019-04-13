@@ -26,7 +26,7 @@ $ git clone https://github.com/blackthrow/playbooks && cd playbooks/
 
 Inside the `playbooks/` directory.
 
-**TODO**: mention var/users.yaml
+**TODO**: edit passwords in var/users.yaml
 
 **TODO**: edit inventory
 
