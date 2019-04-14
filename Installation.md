@@ -1,27 +1,19 @@
-Download an image for your device:
+Download bootable image for your device:
 
 ```
 $ wget !!TODO!!
 ```
 
-Write the image to a removable media (i.e. sd card):
+Write the image on an SD card:
 
 ```
 $ sudo dd if=archlinux-rpi3-latest.img of=/dev/mmcblk0p1 bs=4M
 ```
-Place the card in your Raspberry Pi, attach Ethernet cable between the device and your router. Archlinux configures Ethernet device to use DHCP, **it won't work if you connect the device to your computer directly**, unless you turn your computer into a router. The easiest way to do so is to use NetworkManager's [shared to other computers](https://jeremy.visser.name/2009/03/simple-internet-connection-sharing-with-networkmanager/), this works on most distros out of box.
 
-To determine what IP address has been assigned to the device, list your computer's arp table. The string `b8:27:eb` is OUI assigned to the Raspberry Pi Foundation.
+Place the card in your device, attach Ethernet cable to the device with connection to the Internet, and wait for it to boot. After few seconds, your device should be accessible via SSH. To determine what IP address has been assigned to the device, listen for ARP requests or consult your router's administration dashboard. The device has MAC address that begins with `b8:27:eb` - that's OUI assigned to the Raspberry Pi Foundation.
 
-```
-$ arp -a | grep -i b8:27:eb
-? (192.168.100.38) at b8:27:eb:e0:7f:57 [ether] on eth1
-```
+Things become much simpler if you can connect the device to a display and keyboard.
 
-Find out whether you are able to connect to the device via SSH, using Archlinux's default credentials (**alarm**:**alarm**).
+Use Arch Linux default credentials **alarm:alarm** to log in.
 
-```
-$ ssh alarm@<your-device-ip>
-```
-
-If SSH connection works, you may now proceed to [first boot configuration](First-boot-configuration).
+When logged in, proceed to [first boot configuration](First-boot-configuration).
