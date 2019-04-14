@@ -22,8 +22,8 @@ Clone git repository with configuration playbooks.
 # git clone https://github.com/blackthrow/playbooks && cd playbooks/
 ```
 
-Run the `first-boot.yaml` playbook.
+Run `first-boot.yaml` playbook.
 
 ```
-$ ansible-playbook -i inventory.ini first-boot.yaml
+# ansible-playbook -i inventory.ini first-boot.yaml
 ```
