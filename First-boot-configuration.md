@@ -27,3 +27,9 @@ Run `first-boot.yaml` playbook.
 ```
 # ansible-playbook -i inventory.ini first-boot.yaml
 ```
+
+The playbook:
+
+* installs and configures needed software (Docker, Tor,...)
+* adds and configures system users
+* disables default user accounts
