@@ -3,6 +3,7 @@ Download bootable image for your device:
 ```
 $ wget !!TODO!!
 ```
+**Bootable images are not ready, yet. Use Arch Linux ARM [guide](https://archlinuxarm.org/platforms/armv8/broadcom/raspberry-pi-3#installation) to install the base system. This must be resolved in the future!**
 
 Write the image on an SD card:
 
