@@ -2,7 +2,7 @@ Depending on your setup, choose the right method of configuration. If your devic
 
 After the configuration, your device will be configured to:
 
-* authenticate users via SSH, using keys only
+* authenticate users via SSH, with private keys only
 * accept SSH connections via Tor Hidden Service address
 * jail authenticated users inside a Docker container
 
