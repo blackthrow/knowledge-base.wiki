@@ -12,6 +12,8 @@ A new keypair is generated for each user, unless one already exists. The keys ar
 
 ```
 $ find resources/ -type f -name id_rsa
+resources/localhost/home/user/.ssh/id_rsa
+resources/localhost/root/.ssh/id_rsa
 ```
 
 ### Onion address
@@ -20,6 +22,7 @@ Addresses of configured hidden services can be found in `resources/` directory. 
 
 ```
 $ find resources/ -type f -name hostname
+resources/localhost/var/lib/tor/blackthrow_sshd/hostname
 ```
 
 ## Local configuration
