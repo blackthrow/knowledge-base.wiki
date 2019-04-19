@@ -38,6 +38,6 @@ Run first-boot.yaml playbook.
 # ansible-playbook -i inventory.local.ini first-boot.yaml
 ```
 
-If you didn't change root's password, value of `ansible_become_pass` configured in inventory.local.ini should work. If you did change the password, update the value accordingly.
+If you didn't change root's password, value of `ansible_become_pass` configured in inventory.local.ini will work. If you did change the password, update the value accordingly.
 
 ## Remote configuration (via SSH)
