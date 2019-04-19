@@ -1,6 +1,6 @@
 Depending on your setup, choose the right method of configuration. If your device is connected to a display and a keyboard, follow the instructions in Local configuration. Remote configuration assumes working SSH connection.
 
-After the configuration is done, your device will be configured to:
+After the configuration, your device will be configured to:
 
 * authenticate users via SSH, using keys only
 * accept SSH connections via Tor Hidden Service address
