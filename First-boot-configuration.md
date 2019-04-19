@@ -8,7 +8,7 @@ After the configuration, your device will be configured to:
 
 ### SSH keys
 
-A new keypair is generated for each user, unless one already exists. The keys are then exported to host machine, if configuring remotely, and stored under `resources/`.
+A new keypair is generated for each user, unless one already exists. The keys are then exported and stored in `resources/` in the directory with playbooks.
 
 ### Onion address
 
