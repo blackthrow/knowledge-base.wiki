@@ -8,11 +8,19 @@ After the configuration, your device will be configured to:
 
 ### SSH keys
 
-A new keypair is generated for each user, unless one already exists. The keys are then exported and stored in `resources/` in the directory with playbooks.
+A new keypair is generated for each user, unless one already exists. The keys are then exported and stored in `resources/` in the directory with playbooks. Search keys:
+
+```
+$ find resources/ -type f -name id_rsa
+```
 
 ### Onion address
 
-TODO: explain how to find the onion address.
+Addresses of configured hidden services can be found in `resources/` directory. Search hostname files:
+
+```
+$ find resources/ -type f -name hostname
+```
 
 ## Local configuration
 
