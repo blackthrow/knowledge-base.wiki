@@ -6,11 +6,11 @@ After the configuration, your device will be configured to:
 * accept SSH connections via Tor Hidden Service address
 * jail authenticated users inside a Docker container
 
-## SSH keys
+### SSH keys
 
 A new keypair is generated for each user, unless one already exists. The keys are then exported to host machine, if configuring remotely, and stored under `resources/`.
 
-## Onion address
+### Onion address
 
 TODO: explain how to find the onion address.
 
